@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ippo 一歩 · Kelas bahasa Jepang untuk anak muda Indonesia</title>
+<meta name="description" content="Ippo adalah kelas bahasa Jepang untuk anak muda Indonesia: dari nol sampai siap ujian JLPT dan kerja di Jepang, dengan latihan soal setiap minggu.">
+<meta property="og:title" content="Ippo 一歩 · Kelas bahasa Jepang">
+<meta property="og:description" content="Satu langkah setiap minggu, dari Indonesia ke Jepang.">
+<meta name="theme-color" content="#2e7d3a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* IPPO 一歩 — papan stasiun. Ippo = stasiun transit di rute IDN → JPN.
+   Hijau jalur #2E7D3A, kuning peron #F4C430, arang #23272B, beton #E9ECEE. Huruf M PLUS 2. */
+:root{--g:#2e7d3a;--g2:#1f5f2a;--y:#f4c430;--ink:#23272b;--soft:#555c62;--mute:#7a8086;--line:#d5d9dc;--line2:#e3e6e8;--page:#f6f7f8;--con:#e9ecee}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 "M PLUS 2",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--g)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--g2);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,4vw)}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:6px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+.btn.alt{background:#fff;color:var(--ink);border-color:#c4c9cd}
+.btn.g{background:var(--g);border-color:var(--g)}
+.btn:hover{filter:brightness(1.12)}.btn.alt:hover{filter:none;background:var(--page)}
+
+/* nav */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line2)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.brand{display:flex;align-items:baseline;gap:7px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand b{font-size:24px;font-weight:900;line-height:1}.brand span{font-size:12px;font-weight:600}.brand i{font-style:normal;font-size:12px;font-weight:800;letter-spacing:.2em}
+.top nav{margin-left:auto;display:flex;gap:22px;align-items:center}
+.top nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.top nav a:hover{color:var(--g)}
+.top nav .btn{min-height:40px;padding:0 16px;font-size:14px;color:#fff}
+@media(max-width:760px){.top nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:var(--con);border-bottom:1px solid var(--line2);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-top:72px;padding-bottom:80px}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-weight:800;letter-spacing:-.01em}
+.hero .lead{margin-top:18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.hero small{display:block;margin-top:14px;color:var(--mute);font-size:14px}
+.signwrap{display:flex;justify-content:center;perspective:900px}
+.sign{width:min(420px,100%);background:#fff;border-radius:8px;box-shadow:0 1px 0 #c5cacf,0 18px 40px rgba(35,39,43,.16);overflow:hidden;transform:rotateY(-6deg) rotateX(2deg)}
+.sign .face{text-align:center;padding:34px 24px 22px}
+.sign .kj{font-size:clamp(88px,11vw,124px);font-weight:900;line-height:1;letter-spacing:.06em;margin-left:.06em}
+.sign .kn{font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1;margin-top:14px;letter-spacing:.24em;margin-left:.24em}
+.sign .band{background:var(--g);color:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:11px 18px;font-weight:800;font-size:18px}
+.sign .band span:last-child{text-align:right}
+.sign .pill{background:#fff;color:var(--g);border-radius:99px;padding:2px 18px;font-size:19px;letter-spacing:.26em;text-indent:.26em}
+.sign .peron{height:10px;background:var(--y)}
+.post{width:14px;height:56px;margin:0 auto;background:linear-gradient(90deg,#b9bfc4,#d6dade 45%,#aeb4b9)}
+@media(max-width:480px){.sign .band{font-size:15px;padding:10px 12px}.sign .pill{font-size:15px;padding:1px 12px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px;padding-bottom:56px}.signwrap{order:-1}.sign{transform:none;width:min(340px,100%)}.post{display:none}}
+
+/* sections */
+section.s{padding:96px 0}
+section.s.alt{background:var(--page);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.head{max-width:680px}.head .lead{margin-top:12px}
+@media(max-width:760px){section.s{padding:64px 0}}
+
+/* route map */
+.route{margin-top:48px;position:relative}
+.route ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative}
+.route ol::before{content:"";position:absolute;left:calc(100%/14);right:calc(100%/14);top:22px;height:6px;background:var(--g);border-radius:3px}
+.route li{position:relative;text-align:center;padding:0 6px}
+.stop{position:relative;z-index:1;width:50px;height:50px;margin:0 auto;border-radius:50%;background:#fff;border:6px solid var(--g);display:grid;place-items:center;font-weight:900;font-size:15px}
+.route li.end .stop{background:var(--ink);border-color:var(--ink);color:#fff;font-size:12px}
+.route li.hub .stop{background:var(--y);border-color:var(--ink)}
+.route h3{font-size:16px;margin-top:14px}
+.route p{font-size:14px;line-height:1.55;color:var(--soft);margin-top:6px}
+.route .tag{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--g2);background:#e6f2e8;border-radius:4px;padding:1px 8px}
+@media(max-width:900px){
+ .route ol{grid-template-columns:1fr;gap:0}
+ .route ol::before{left:22px;right:auto;top:25px;bottom:25px;width:6px;height:auto}
+ .route li{display:grid;grid-template-columns:50px 1fr;gap:4px 18px;text-align:left;padding:0 0 26px}
+ .route li .stop{grid-row:span 3;margin:0}
+ .route h3{margin-top:10px}.route p{margin-top:0}.route .tag{justify-self:start;margin-top:4px}
+}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px}
+.how .n{font-size:14px;font-weight:800;color:var(--g);border-top:3px solid var(--g);padding-top:12px;display:block}
+.how h3{margin-top:10px}.how p{margin-top:8px;color:var(--soft);font-size:16px}
+@media(max-width:860px){.how{grid-template-columns:1fr;gap:28px}}
+
+/* practice */
+.prac{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:64px;align-items:center}
+.prac ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:14px}
+.prac li{padding-left:28px;position:relative;color:var(--soft)}
+.prac li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:4px;background:var(--g);border-radius:2px}
+.prac li b{color:var(--ink)}
+.prac .cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+.phone{width:320px;margin:0 auto;border-radius:34px;background:var(--ink);padding:12px;box-shadow:0 24px 50px rgba(35,39,43,.22)}
+.scr{border-radius:24px;overflow:hidden;background:var(--page);font-size:13px;line-height:1.4}
+.scr .t{background:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:baseline}
+.scr .t b{font-size:17px;font-weight:900}.scr .t span{color:var(--soft);font-size:11px}
+.scr .r{background:var(--g);color:#fff;display:flex;justify-content:space-between;padding:6px 14px;font-weight:700;font-size:12px}
+.scr .r b{font-weight:800}
+.scr .y{height:3px;background:var(--y)}
+.scr .b{padding:14px}
+.scr .pg{display:flex;justify-content:space-between;color:var(--soft);font-size:12px}.scr .pg b{color:var(--ink)}
+.scr .ds{display:flex;gap:2px;margin:8px 0 12px}.scr .ds i{flex:1;height:3px;background:var(--line)}.scr .ds i.d{background:var(--g)}.scr .ds i.c{background:var(--ink)}
+.scr .q{background:#fff;border:1px solid var(--line2);border-radius:5px;padding:12px}
+.scr .q small{color:var(--soft);font-size:11px}.scr .q p{font-size:21px;font-weight:600;margin-top:8px;white-space:nowrap}
+.scr .o{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:5px;padding:9px 12px;margin-top:6px;font-size:17px}
+.scr .o em{font-style:normal;color:var(--soft);font-size:12px;width:8px}.scr .o span{flex:1}.scr .o i{width:14px;height:14px;border-radius:50%;border:1.5px solid #9aa0a6}
+.scr .o.on{border-color:var(--g);box-shadow:inset 0 0 0 1px var(--g);font-weight:600}.scr .o.on i{border:5px solid var(--g)}
+.scr .nv{display:flex;gap:6px;padding:10px 14px 14px;background:#fff;border-top:1px solid var(--line2);margin-top:14px}
+.scr .nv span{border:1px solid var(--line);border-radius:5px;padding:7px 10px;font-weight:700;font-size:12px}.scr .nv span:last-child{flex:1;text-align:center;background:var(--ink);color:#fff;border-color:var(--ink)}
+@media(max-width:900px){.prac{grid-template-columns:1fr;gap:48px}}
+@media(max-width:380px){.phone{width:100%}}
+
+/* name story */
+.story{display:grid;grid-template-columns:auto minmax(0,1fr);gap:56px;align-items:center}
+.story .big{font-size:clamp(120px,16vw,200px);font-weight:900;line-height:.9;letter-spacing:.04em}
+.story .lead{margin-top:14px}
+.story dl{margin:26px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:16px}
+.story dt{font-weight:800}.story dd{margin:0;color:var(--soft)}
+@media(max-width:760px){.story{grid-template-columns:1fr;gap:20px}.story .big{font-size:120px}}
+
+/* faq */
+.faq{margin-top:40px;max-width:780px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:700;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.faq details p{padding:0 0 22px;color:var(--soft);max-width:66ch}
+
+/* join */
+.join{background:var(--g);color:#fff}
+.join .wrap{padding-top:88px;padding-bottom:88px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.join h2{color:#fff}.join .lead{color:rgba(255,255,255,.88);margin-top:12px}
+.join .cta{display:flex;flex-wrap:wrap;gap:10px}
+.join .btn{background:#fff;color:var(--ink);border-color:#fff}
+.join .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.join .btn.alt:hover{background:rgba(255,255,255,.08)}
+.join+.peron{height:8px;background:var(--y)}
+@media(max-width:760px){.join .wrap{grid-template-columns:1fr;padding-top:64px;padding-bottom:64px}}
+
+footer{padding:40px 0 48px;color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:baseline}
+footer .brand b{font-size:20px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#" aria-label="Ippo, ke atas halaman"><b lang="ja">一歩</b><span lang="ja">いっぽ</span><i>IPPO</i></a>
+  <nav aria-label="Menu utama">
+   <a href="#rute">Rute belajar</a>
+   <a href="#cara">Cara belajar</a>
+   <a href="#latihan">Latihan</a>
+   <a href="#tanya">Tanya jawab</a>
+   <a class="btn g" href="#daftar">Daftar</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Satu langkah dulu. Jepang menyusul.</h1>
+   <p class="lead">Ippo adalah kelas bahasa Jepang untuk anak muda Indonesia. Mulai dari huruf hiragana sampai siap ujian JLPT dan kerja di Jepang, satu langkah setiap minggu.</p>
+   <div class="cta">
+    <a class="btn g" href="#daftar">Daftar kelas</a>
+    <a class="btn alt" href="https://radyningrat.github.io/kelas-rad/">Coba latihan soal</a>
+   </div>
+   <small>Latihan soalnya gratis dan bisa dicoba sekarang, tanpa daftar.</small>
+  </div>
+  <div class="signwrap" aria-hidden="true">
+   <div>
+    <div class="sign">
+     <div class="face"><div class="kj" lang="ja">一歩</div><div class="kn" lang="ja">いっぽ</div></div>
+     <div class="band"><span>‹ IDN</span><span class="pill">IPPO</span><span>JPN ›</span></div>
+     <div class="peron"></div>
+    </div>
+    <div class="post"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="rute">
+ <div class="wrap">
+  <div class="head">
+   <h2>Rute belajar dari Indonesia ke Jepang</h2>
+   <p class="lead">Setiap level JLPT adalah satu stasiun. Kamu mulai dari stasiun mana pun sesuai kemampuanmu sekarang, lalu naik satu stasiun setiap kali siap.</p>
+  </div>
+  <div class="route">
+   <ol>
+    <li class="end"><div class="stop">IDN</div><h3>Berangkat</h3><p>Mulai dari nol: hiragana, katakana, salam, dan perkenalan diri.</p></li>
+    <li><div class="stop">N5</div><h3>Dasar</h3><p>Kalimat sederhana sehari-hari dan sekitar 100 kanji dasar.</p></li>
+    <li class="hub"><div class="stop">N4</div><h3>Siap melamar</h3><p>Percakapan dasar. Level ini umum disyaratkan untuk visa kerja Tokutei Ginou.</p><span class="tag">Transit kerja</span></li>
+    <li><div class="stop">N3</div><h3>Menengah</h3><p>Mengikuti percakapan sehari-hari dengan kecepatan wajar.</p></li>
+    <li><div class="stop">N2</div><h3>Mahir</h3><p>Membaca berita dan dokumen kerja, nilai tambah besar saat melamar.</p></li>
+    <li><div class="stop">N1</div><h3>Lancar</h3><p>Memahami bahasa Jepang di hampir semua situasi.</p></li>
+    <li class="end"><div class="stop">JPN</div><h3>Tiba</h3><p>Belajar, bekerja, dan hidup di Jepang dengan percaya diri.</p></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="s alt" id="cara">
+ <div class="wrap">
+  <div class="head">
+   <h2>Cara belajar di Ippo</h2>
+   <p class="lead">Ritmenya mingguan, supaya belajar bahasa Jepang muat di sela sekolah atau kerja.</p>
+  </div>
+  <div class="how">
+   <div><span class="n">Setiap minggu</span><h3>Satu materi, dibahas tuntas</h3><p>Kosakata, pola kalimat, dan kanji untuk minggu itu dijelaskan dalam bahasa Indonesia, lengkap dengan contoh yang dipakai orang Jepang sehari-hari.</p></div>
+   <div><span class="n">Akhir minggu</span><h3>Latihan soal lewat link</h3><p>Kamu mengerjakan 20 soal pilihan ganda di HP. Cukup isi nama, tidak perlu aplikasi atau akun.</p></div>
+   <div><span class="n">Sesudahnya</span><h3>Pengajar memeriksa hasilmu</h3><p>Jawaban langsung masuk ke pengajar. Bagian yang masih lemah dibahas lagi di pertemuan berikutnya.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="latihan">
+ <div class="wrap prac">
+  <div>
+   <h2>Latihan mingguan yang terasa seperti ujian sungguhan</h2>
+   <p class="lead" style="margin-top:12px">Format soalnya dibuat mirip lembar JLPT, supaya saat ujian nanti kamu sudah terbiasa.</p>
+   <ul>
+    <li><b>Pilihan bernomor 1–4</b> dengan instruksi berbahasa Jepang dan artinya.</li>
+    <li><b>Tombol "Tandai"</b> untuk soal yang masih ragu, dicek lagi sebelum kirim.</li>
+    <li><b>Urutan pilihan diacak</b> untuk setiap murid, jadi tidak bisa saling contek.</li>
+    <li><b>Nilai diumumkan pengajar</b>, lengkap dengan pembahasannya.</li>
+   </ul>
+   <div class="cta"><a class="btn" href="https://radyningrat.github.io/kelas-rad/">Coba latihan minggu ini</a></div>
+  </div>
+  <div class="phone" aria-hidden="true">
+   <div class="scr">
+    <div class="t"><b lang="ja">一歩</b><span>Sari · Kelas B</span></div>
+    <div class="r"><span>‹ N5</span><b>N4 · Minggu 1</b><span>N3 ›</span></div>
+    <div class="y"></div>
+    <div class="b">
+     <div class="pg"><span><b>Soal 7</b> / 20</span><span>Tandai</span></div>
+     <div class="ds"><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="c"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+     <div class="q"><small lang="ja">いちばん いい ものを 一つ えらんで ください。</small><p lang="ja">毎朝6時（　）起きます。</p></div>
+     <div class="o"><em>1</em><span lang="ja">で</span><i></i></div>
+     <div class="o on"><em>2</em><span lang="ja">に</span><i></i></div>
+     <div class="o"><em>3</em><span lang="ja">を</span><i></i></div>
+     <div class="o"><em>4</em><span lang="ja">から</span><i></i></div>
+    </div>
+    <div class="nv"><span>Sebelumnya</span><span>Soal berikutnya</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="s alt">
+ <div class="wrap story">
+  <div class="big" lang="ja" aria-hidden="true">一歩</div>
+  <div>
+   <h2>Kenapa namanya Ippo?</h2>
+   <p class="lead">一歩 (ippo) artinya <b>satu langkah</b>. Belajar bahasa Jepang memang panjang, tapi selalu dimulai dari satu langkah kecil, lalu diulang setiap minggu.</p>
+   <dl>
+    <dt lang="ja">一歩</dt><dd>kanji: satu (一) + langkah (歩)</dd>
+    <dt lang="ja">いっぽ</dt><dd>cara bacanya dalam hiragana</dd>
+    <dt>IPPO</dt><dd>stasiun transit di rute IDN → JPN</dd>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="tanya">
+ <div class="wrap">
+  <div class="head"><h2>Tanya jawab</h2></div>
+  <div class="faq">
+   <details><summary>Saya belum bisa bahasa Jepang sama sekali. Bisa ikut?</summary><p>Bisa. Rute belajar Ippo dimulai dari stasiun IDN, yaitu dari nol: hiragana, katakana, dan perkenalan diri.</p></details>
+   <details><summary>Untuk siapa kelas ini?</summary><p>Untuk anak muda Indonesia yang ingin lulus JLPT, bekerja di Jepang (misalnya lewat visa Tokutei Ginou), kuliah, atau sekadar suka budaya Jepang dan ingin benar-benar bisa bahasanya.</p></details>
+   <details><summary>Siapa yang mengajar?</summary><p>Pengajar Ippo adalah orang Indonesia yang tinggal dan bekerja di Jepang, jadi materi yang diajarkan adalah bahasa Jepang yang benar-benar dipakai sehari-hari dan di tempat kerja.</p></details>
+   <details><summary>Bagaimana latihan mingguannya dikerjakan?</summary><p>Kamu mendapat satu link. Buka di HP, isi nama, kerjakan 20 soal, lalu tekan "Selesai &amp; kirim". Jawabanmu langsung sampai ke pengajar. Tidak perlu aplikasi atau akun.</p></details>
+   <details><summary>Berapa biayanya?</summary><p>Biaya dan jadwal kelas berikutnya diinformasikan saat kamu menghubungi kami lewat tombol daftar di bawah.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="join" id="daftar">
+ <div class="wrap">
+  <div>
+   <h2>Siap ambil langkah pertama?</h2>
+   <p class="lead" id="joinlead">Kirim pesan untuk tanya jadwal, biaya, dan level yang cocok untukmu.</p>
+  </div>
+  <div class="cta" id="joincta">
+   <a class="btn" id="wa" href="#" hidden>Chat lewat WhatsApp</a>
+   <a class="btn alt" href="https://radyningrat.github.io/kelas-rad/">Coba latihan dulu</a>
+  </div>
+ </div>
+</section>
+<div class="peron" style="height:8px;background:var(--y)"></div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a class="brand" href="#"><b lang="ja">一歩</b><span lang="ja">いっぽ</span><i>IPPO</i></a>
+  <span>Kelas bahasa Jepang · satu langkah setiap minggu</span>
+ </div>
+</footer>
+
+<script>
+// Isi nomor WhatsApp pengajar di sini (format internasional tanpa +, contoh: 6281234567890).
+const WA = '';
+if (WA) {
+  const a = document.getElementById('wa');
+  a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Halo Ippo, saya mau tanya soal kelas bahasa Jepang.');
+  a.hidden = false;
+} else {
+  document.getElementById('joinlead').textContent = 'Untuk jadwal, biaya, dan level yang cocok, hubungi pengajar Ippo secara langsung. Sambil menunggu, coba dulu latihan minggu ini.';
+}
+</script>
+</body>
+</html>

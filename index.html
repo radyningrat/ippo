@@ -50,18 +50,18 @@ p{margin:0}
 .hero .lead{margin-top:18px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .hero small{display:block;margin-top:14px;color:var(--mute);font-size:14px}
-.signwrap{display:flex;justify-content:center;perspective:900px}
-.sign{width:min(420px,100%);background:#fff;border-radius:8px;box-shadow:0 1px 0 #c5cacf,0 18px 40px rgba(35,39,43,.16);overflow:hidden;transform:rotateY(-6deg) rotateX(2deg)}
-.sign .face{text-align:center;padding:34px 24px 22px}
+.signwrap{display:flex;justify-content:center;perspective:900px}.signwrap>div{width:100%;display:flex;flex-direction:column;align-items:center}
+.sign{width:min(540px,100%);background:#fff;border-radius:8px;box-shadow:0 1px 0 #c5cacf,0 18px 40px rgba(35,39,43,.16);overflow:hidden;transform:rotateY(-6deg) rotateX(2deg)}
+.sign .face{text-align:center;padding:30px 24px 22px}
 .sign .kj{font-size:clamp(88px,11vw,124px);font-weight:900;line-height:1;letter-spacing:.06em;margin-left:.06em}
 .sign .kn{font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1;margin-top:14px;letter-spacing:.24em;margin-left:.24em}
-.sign .band{background:var(--g);color:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:11px 18px;font-weight:800;font-size:18px}
+.sign .band{background:var(--g);color:#fff;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:12px 24px;font-weight:800;font-size:19px}
 .sign .band span:last-child{text-align:right}
 .sign .pill{background:#fff;color:var(--g);border-radius:99px;padding:2px 18px;font-size:19px;letter-spacing:.26em;text-indent:.26em}
 .sign .peron{height:10px;background:var(--y)}
 .post{width:14px;height:56px;margin:0 auto;background:linear-gradient(90deg,#b9bfc4,#d6dade 45%,#aeb4b9)}
-@media(max-width:480px){.sign .band{font-size:15px;padding:10px 12px}.sign .pill{font-size:15px;padding:1px 12px}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px;padding-bottom:56px}.signwrap{order:-1}.sign{transform:none;width:min(340px,100%)}.post{display:none}}
+@media(max-width:480px){.sign .band{font-size:16px;padding:10px 16px}.sign .pill{font-size:16px;padding:1px 16px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px;padding-bottom:56px}.signwrap{order:-1}.sign{transform:none;width:100%;max-width:520px}.sign .face{padding:24px 20px 18px}.sign .kj{font-size:clamp(76px,24vw,110px)}.post{display:none}}
 
 /* sections */
 section.s{padding:96px 0}
